@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-10-26T11:29:26+00:00",
-  "total": 153,
+  "last_updated": "2026-11-23T11:32:45Z",
+  "total": 149,
   "jobs": [
     {
       "id": "praia-health-senior-java-backend-engineer-2026-08-25",
@@ -672,48 +672,6 @@
       ]
     },
     {
-      "title": "Full Stack Java Engineer - 60% frontend, 40% backend",
-      "company": "Mutual of Omaha",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-07-02",
-      "salary_min": 100000,
-      "salary_max": 140000,
-      "salary_text": "$100,000 - $140,000 plus annual bonus",
-      "employment_type": "Full-time",
-      "experience_level": "Senior",
-      "source": "Mutual of Omaha Careers",
-      "url": "https://www.mutualofomaha.com/careers/jobs/detail/504949",
-      "description_snippet": "Build React frontend features and Java/Spring Boot REST services for an employer-facing benefits enrollment portal, using Kafka, MongoDB, AWS, Kubernetes, CI/CD, and unit testing.",
-      "key_skills": [
-        "Java",
-        "Spring Boot",
-        "React",
-        "REST APIs",
-        "SQL",
-        "Kafka",
-        "Kubernetes",
-        "JUnit"
-      ],
-      "benefits_highlights": [
-        "Annual bonus opportunity",
-        "401(k) with company contribution and match",
-        "Paid holidays",
-        "Remote work"
-      ],
-      "match_score": 96,
-      "match_reasons": [
-        "Java/Spring Boot and React full-stack match",
-        "REST APIs and microservices",
-        "Kubernetes and CI/CD",
-        "Remote US full-time",
-        "Healthcare/benefits platform"
-      ],
-      "id": "mutual-of-omaha-full-stack-java-engineer-60-frontend-40-backend-2026-07-02"
-    },
-    {
       "id": "eliassen-group-senior-full-stack-java-developer-2026-07-29",
       "title": "Senior Full Stack Java Developer",
       "company": "Eliassen Group",
@@ -1328,48 +1286,6 @@
       ]
     },
     {
-      "title": "Backend Engineer (Remote)",
-      "company": "Soulside AI",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-07-17",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": "Competitive salary plus significant equity package",
-      "employment_type": "Full-time",
-      "experience_level": "Senior",
-      "source": "Indeed",
-      "url": "https://in.indeed.com/viewjob?jk=73998fab2e26e699",
-      "description_snippet": "Build scalable backend systems for behavioral-health care using Spring Boot, Java, AWS, Kafka/Kinesis/SQS, distributed systems, observability, and HIPAA-aware security controls.",
-      "key_skills": [
-        "Java",
-        "Spring Boot",
-        "AWS",
-        "Kafka",
-        "Microservices",
-        "REST APIs",
-        "Kubernetes",
-        "Docker"
-      ],
-      "benefits_highlights": [
-        "Significant equity package",
-        "Health insurance",
-        "Dental and vision insurance",
-        "Remote-first culture"
-      ],
-      "match_score": 95,
-      "match_reasons": [
-        "Deep Spring Boot/Java alignment",
-        "Distributed systems and messaging",
-        "AWS, Docker/Kubernetes",
-        "Behavioral-health domain",
-        "Remote US full-time"
-      ],
-      "id": "soulside-ai-backend-engineer-remote-2026-07-17"
-    },
-    {
       "id": "venuiti-solutions-lead-software-developer-java-2026-09-12",
       "title": "Lead Software Developer (Java)",
       "company": "Venuiti Solutions",
@@ -1733,6 +1649,46 @@
         "Cloud SaaS and healthcare search systems",
         "Backend and API responsibilities",
         "Remote full-time U.S. role"
+      ]
+    },
+    {
+      "id": "mutual-of-omaha-full-stack-engineer-java-react-2026-11-13",
+      "title": "Full Stack Engineer (Java, React)",
+      "company": "Mutual of Omaha",
+      "location": "Remote (United States or Puerto Rico)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-13",
+      "salary_min": 125000,
+      "salary_max": 155000,
+      "salary_text": "Engineer II: $125,000-$140,000; Engineer III: $140,000-$155,000, plus annual bonus",
+      "employment_type": "Full-time",
+      "experience_level": "Mid-Senior",
+      "source": "Mutual of Omaha Careers",
+      "url": "https://www.mutualofomaha.com/careers/jobs/detail/505401",
+      "description_snippet": "Build full-stack customer applications using React, Java, Spring Boot, REST APIs, microservices, AWS, Kafka, MuleSoft, CI/CD, and containerized applications. Remote within the United States or Puerto Rico; periodic in-person meetings may be required. The listing closes December 18, 2026.",
+      "key_skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "REST APIs",
+        "Microservices",
+        "AWS",
+        "Kafka",
+        "CI/CD"
+      ],
+      "benefits_highlights": [
+        "Annual bonus opportunity",
+        "401(k) contribution and match",
+        "Vacation, personal time, and paid holidays"
+      ],
+      "match_score": 95,
+      "match_reasons": [
+        "Direct Java, Spring Boot, React, and REST API match",
+        "Strong microservices and CI/CD overlap",
+        "Remote US eligibility",
+        "Engineer II/III levels align with the target experience band"
       ]
     },
     {
@@ -3180,90 +3136,6 @@
       ]
     },
     {
-      "title": "Lead Backend Engineer - Data Interoperability",
-      "company": "B.well Connected Health",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-06-30",
-      "salary_min": 175000,
-      "salary_max": 210000,
-      "salary_text": "$175,000 - $210,000 / year plus stock options",
-      "employment_type": "Full-time",
-      "experience_level": "Senior",
-      "source": "Indeed",
-      "url": "https://www.indeed.com/q-backend-health-l-remote-jobs.html",
-      "description_snippet": "Lead backend engineering for healthcare data interoperability, building scalable services and integrations that connect health data across systems.",
-      "key_skills": [
-        "Backend engineering",
-        "REST APIs",
-        "Microservices",
-        "SQL",
-        "Cloud",
-        "Data integration",
-        "Docker",
-        "Kubernetes"
-      ],
-      "benefits_highlights": [
-        "Stock options",
-        "Medical/Dental/Vision",
-        "Paid time off",
-        "Remote work"
-      ],
-      "match_score": 91,
-      "match_reasons": [
-        "Healthcare interoperability domain",
-        "Backend and integration focus",
-        "Scalable services and APIs",
-        "Remote US full-time",
-        "Senior/lead scope"
-      ],
-      "id": "b-well-connected-health-lead-backend-engineer-data-interoperability-2026-06-30"
-    },
-    {
-      "id": "elastic-senior-java-engineer-distributed-systems-2026-07-19",
-      "title": "Senior Java Engineer, Distributed Systems",
-      "company": "Elastic",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-07-19",
-      "salary_min": 133000,
-      "salary_max": 253000,
-      "salary_text": "$133,000 - $253,000 / year",
-      "employment_type": "Full-time",
-      "experience_level": "Senior",
-      "source": "RemoteFront",
-      "url": "https://www.remotefront.com/companies/Elastic",
-      "description_snippet": "Remote senior Java engineering role in distributed systems at Elastic. The current remote openings page lists Java, cloud, database, SQL/PostgreSQL, Docker, Jenkins, and testing as relevant technologies.",
-      "key_skills": [
-        "Java",
-        "Distributed systems",
-        "Cloud",
-        "SQL",
-        "PostgreSQL",
-        "Docker",
-        "Jenkins",
-        "Testing"
-      ],
-      "benefits_highlights": [
-        "$133,000-$253,000 advertised salary range",
-        "Remote work",
-        "Full-time role",
-        "Distributed-search technology environment"
-      ],
-      "match_score": 91,
-      "match_reasons": [
-        "Direct senior Java match",
-        "Distributed systems and databases",
-        "Docker/Jenkins alignment",
-        "Remote US full-time",
-        "Strong backend-platform fit"
-      ]
-    },
-    {
       "id": "mutual-of-omaha-cloud-platform-developer-engineer-aws-cdk-typescript-with-java-remote-2026-08-04",
       "title": "Cloud Platform Developer Engineer (AWS CDK/TypeScript) with Java - Remote",
       "company": "Mutual of Omaha",
@@ -3698,87 +3570,44 @@
       ]
     },
     {
-      "title": "Senior Backend Engineer - Provider Directory",
-      "company": "B.well Connected Health",
-      "location": "Remote (US)",
+      "id": "veeva-senior-software-engineer-full-stack-2026-11-23",
+      "title": "Senior Software Engineer - Full Stack",
+      "company": "Veeva Systems",
+      "location": "Remote (United States; product hubs include Boston, Columbus, Kansas City, New York City, Pleasanton, and Raleigh)",
       "location_type": "Remote",
       "is_wny": false,
       "is_remote": true,
-      "posted_date": "2026-06-30",
-      "salary_min": 160000,
-      "salary_max": 190000,
-      "salary_text": "$160,000 - $190,000 / year plus stock options",
+      "posted_date": "2026-11-23",
+      "salary_min": 110000,
+      "salary_max": 270000,
+      "salary_text": "$110,000-$270,000 base; additional bonus and/or stock may apply",
       "employment_type": "Full-time",
       "experience_level": "Senior",
-      "source": "Indeed",
-      "url": "https://www.indeed.com/q-backend-health-l-remote-jobs.html",
-      "description_snippet": "Build and operate data-intensive provider-directory systems at scale for a connected-health platform, with emphasis on resilient backend services and integrations.",
+      "source": "Veeva Careers",
+      "url": "https://careers.veeva.com/job/8113a2a8-7621-4849-8e9d-7302aa9d83aa/senior-software-engineer-full-stack-boston-ma/",
+      "description_snippet": "Build scalable full-stack products for a life-sciences industry cloud, with a primary backend focus and work across frontend and DevOps. Requires Java, JavaScript/TypeScript, React, relational databases, and 5+ years of software-product development experience. Remote work is available in the US.",
       "key_skills": [
-        "Backend engineering",
-        "REST APIs",
-        "SQL",
-        "Data modeling",
-        "Microservices",
-        "Cloud",
-        "Docker",
-        "Kubernetes"
-      ],
-      "benefits_highlights": [
-        "Stock options",
-        "Medical/Dental/Vision",
-        "Paid time off",
-        "Remote work"
-      ],
-      "match_score": 90,
-      "match_reasons": [
-        "Healthcare platform match",
-        "Data-intensive backend systems",
-        "APIs and microservices",
-        "Remote US full-time",
-        "Senior-level role"
-      ],
-      "id": "b-well-connected-health-senior-backend-engineer-provider-directory-2026-06-30"
-    },
-    {
-      "id": "better-health-supplies-senior-software-engineer-fullstack-2026-07-09",
-      "title": "Senior Software Engineer, Fullstack",
-      "company": "Better Health Supplies",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-07-09",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": "Competitive salary plus equity package",
-      "employment_type": "Full-time",
-      "experience_level": "Senior",
-      "source": "General Catalyst Job Board",
-      "url": "https://jobs.generalcatalyst.com/companies/better-health-supplies/jobs/85783138-senior-software-engineer-fullstack",
-      "description_snippet": "Remote senior full-stack role at a telehealth and home medical supply company. The listing seeks JavaScript/React/Node/TypeScript, SQL and NoSQL design, AWS, Docker/CI/CD, testing, and HIPAA-aware product engineering.",
-      "key_skills": [
+        "Java",
         "React",
-        "Node.js",
+        "JavaScript",
         "TypeScript",
         "SQL",
-        "AWS",
-        "Docker",
-        "CI/CD",
-        "HIPAA"
+        "REST APIs",
+        "RDBMS",
+        "DevOps"
       ],
       "benefits_highlights": [
-        "Competitive salary plus equity",
-        "Healthcare and dental",
-        "Flexible PTO",
-        "Remote-first telehealth company"
+        "Medical, dental, vision, and life insurance",
+        "Flexible PTO and paid holidays",
+        "Retirement programs",
+        "1% charitable giving program"
       ],
-      "match_score": 90,
+      "match_score": 91,
       "match_reasons": [
-        "Healthcare/telehealth domain",
-        "Senior full-stack scope",
-        "React and SQL fit",
-        "AWS/Docker/CI/CD",
-        "Remote US full-time"
+        "Direct Java, React, and relational-database fit",
+        "Full-stack and backend product work align with Liam\u2019s experience",
+        "Life-sciences software and US remote eligibility",
+        "Senior-level role requires 5+ years of product development"
       ]
     },
     {
@@ -4523,90 +4352,6 @@
       ]
     },
     {
-      "title": "Java Spring Boot Software Engineer (supporting NOAA)",
-      "company": "ASRC Federal",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-07-12",
-      "salary_min": null,
-      "salary_max": null,
-      "salary_text": null,
-      "employment_type": "Full-time",
-      "experience_level": "Mid-Senior",
-      "source": "Indeed",
-      "url": "https://www.indeed.com/q-Java-Spring-Boot-Senior-l-Remote-jobs.html",
-      "description_snippet": "Remote full-time Java/Spring Boot software engineering role supporting an enterprise backend engineering team; search snippet highlights Spring Boot services, APIs, and modern delivery practices.",
-      "key_skills": [
-        "Java",
-        "Spring Boot",
-        "REST APIs",
-        "Microservices",
-        "SQL",
-        "Docker",
-        "Kubernetes",
-        "Jenkins"
-      ],
-      "benefits_highlights": [
-        "Health insurance",
-        "Dental and vision insurance",
-        "401(k)",
-        "Paid time off"
-      ],
-      "match_score": 88,
-      "match_reasons": [
-        "Java and Spring Boot fit",
-        "Backend services and APIs",
-        "Remote US full-time",
-        "Docker/Kubernetes alignment",
-        "CI/CD and testing relevance"
-      ],
-      "id": "asrc-federal-java-spring-boot-software-engineer-supporting-noaa-2026-07-12"
-    },
-    {
-      "id": "elastic-principal-java-engineer-distributed-systems-2026-07-19",
-      "title": "Principal Java Engineer, Distributed Systems",
-      "company": "Elastic",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-07-19",
-      "salary_min": 133000,
-      "salary_max": 253000,
-      "salary_text": "$133,000 - $253,000 / year",
-      "employment_type": "Full-time",
-      "experience_level": "Principal",
-      "source": "RemoteFront",
-      "url": "https://www.remotefront.com/companies/Elastic",
-      "description_snippet": "Remote principal Java engineering role in distributed systems at Elastic. The remote openings page identifies Java, cloud, database, SQL/PostgreSQL, Docker, Jenkins, and testing as relevant technologies for the distributed-platform work.",
-      "key_skills": [
-        "Java",
-        "Distributed systems",
-        "Cloud",
-        "SQL",
-        "PostgreSQL",
-        "Docker",
-        "Jenkins",
-        "Testing"
-      ],
-      "benefits_highlights": [
-        "$133,000-$253,000 advertised salary range",
-        "Remote work",
-        "Full-time role",
-        "Principal-level technical scope"
-      ],
-      "match_score": 88,
-      "match_reasons": [
-        "Direct Java/distributed-systems match",
-        "Senior-principal technical scope",
-        "Docker/Jenkins alignment",
-        "Remote US full-time",
-        "Database and platform fit"
-      ]
-    },
-    {
       "id": "cotiviti-software-engineer-java-drools-bitbucket-2026-08-06",
       "title": "Software Engineer - Java / Drools / Bitbucket",
       "company": "Cotiviti",
@@ -4954,48 +4699,6 @@
       ]
     },
     {
-      "title": "Java / Spring Boot Software Developer - REMOTE",
-      "company": "General Dynamics Information Technology",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-07-12",
-      "salary_min": 86250,
-      "salary_max": 97968,
-      "salary_text": "$86,250 - $97,968 / year",
-      "employment_type": "Full-time",
-      "experience_level": "Mid-Senior",
-      "source": "Indeed",
-      "url": "https://www.indeed.com/q-Java-Spring-Boot-Senior-l-Remote-jobs.html",
-      "description_snippet": "Remote full-time Java/Spring Boot developer role covering requirements analysis, system integration, software design, development, and testing for enterprise applications.",
-      "key_skills": [
-        "Java",
-        "Spring Boot",
-        "REST APIs",
-        "Microservices",
-        "SQL",
-        "JUnit",
-        "Docker",
-        "Jenkins"
-      ],
-      "benefits_highlights": [
-        "401(k) matching",
-        "Paid holidays",
-        "Health insurance",
-        "Internal mobility program"
-      ],
-      "match_score": 87,
-      "match_reasons": [
-        "Strong Java/Spring Boot alignment",
-        "Integration and API development",
-        "Testing and CI/CD fit",
-        "Remote US full-time",
-        "Salary disclosed"
-      ],
-      "id": "general-dynamics-information-technology-java-spring-boot-software-developer-remote-2026-07-12"
-    },
-    {
       "id": "roberts-recruiting-senior-sw-engineer-full-stack-2026-09-07",
       "title": "Senior SW Engineer - Full Stack",
       "company": "Roberts Recruiting",
@@ -5190,6 +4893,47 @@
         "AWS, Docker, and Kubernetes align with infrastructure skills",
         "Healthcare marketplace domain",
         "Remote full-time U.S. role"
+      ]
+    },
+    {
+      "id": "veeva-senior-software-engineer-backend-2026-11-22",
+      "title": "Senior Software Engineer - Backend",
+      "company": "Veeva Systems",
+      "location": "Remote (United States; product hubs include Boston, Columbus, Kansas City, New York City, Pleasanton, and Raleigh)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-22",
+      "salary_min": 110000,
+      "salary_max": 270000,
+      "salary_text": "$110,000-$270,000 base; additional bonus and/or stock may apply",
+      "employment_type": "Full-time",
+      "experience_level": "Senior",
+      "source": "Veeva Careers",
+      "url": "https://careers.veeva.com/job/aa612764-6dc2-49f9-ab5a-125b03f6954a/senior-software-engineer-backend-boston-ma/",
+      "description_snippet": "Design and scale backend APIs powering Veeva Ostro\u2019s life-sciences SaaS platform. The role requires 5+ years shipping production software, backend experience in Python, Java, or similar languages, and relational databases, preferably PostgreSQL. Remote work is available in the US.",
+      "key_skills": [
+        "Java",
+        "Python",
+        "REST APIs",
+        "PostgreSQL",
+        "Backend services",
+        "Automated testing",
+        "SaaS",
+        "Scalable architecture"
+      ],
+      "benefits_highlights": [
+        "Medical, dental, vision, and life insurance",
+        "Flexible PTO and paid holidays",
+        "Retirement programs",
+        "1% charitable giving program"
+      ],
+      "match_score": 87,
+      "match_reasons": [
+        "Java and Python backend experience align",
+        "API, SQL/PostgreSQL, testing, and scalable-service work are relevant",
+        "Remote US role at a life-sciences technology company",
+        "Senior role requires 5+ years of production engineering experience"
       ]
     },
     {
@@ -5471,6 +5215,45 @@
         "Strong SQL/query and data-quality overlap",
         "Full-time mid-level role",
         "More BI-focused than application engineering"
+      ]
+    },
+    {
+      "id": "mutual-of-omaha-software-engineer-ii-mongodb-java-2026-11-17",
+      "title": "Software Engineer II with MongoDB and Java experience",
+      "company": "Mutual of Omaha",
+      "location": "Remote (United States)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-17",
+      "salary_min": 120000,
+      "salary_max": 135000,
+      "salary_text": "$120,000-$135,000, plus annual bonus",
+      "employment_type": "Full-time",
+      "experience_level": "Mid-Level",
+      "source": "Mutual of Omaha Careers",
+      "url": "https://www.mutualofomaha.com/careers/jobs/detail/505389",
+      "description_snippet": "Develop Java and Spring Boot microservices for a MongoDB-based operational data platform supporting group-insurance data. The role covers highly available data services, APIs, performance tuning, CI/CD, testing, incident response, and remote work with occasional in-person meetings; applications are open until filled.",
+      "key_skills": [
+        "Java",
+        "Spring Boot",
+        "MongoDB",
+        "Microservices",
+        "REST APIs",
+        "CI/CD",
+        "Distributed systems",
+        "React"
+      ],
+      "benefits_highlights": [
+        "Annual bonus opportunity",
+        "401(k) contribution and match",
+        "Up to 15 vacation days and 11 paid holidays"
+      ],
+      "match_score": 86,
+      "match_reasons": [
+        "Java, Spring Boot, microservices, and API requirements align closely",
+        "Remote US full-time role in group insurance technology",
+        "MongoDB production administration is a significant specialized requirement not listed among Liam\u2019s strongest skills"
       ]
     },
     {
@@ -6147,6 +5930,47 @@
         "SQL, microservices, and cloud overlap",
         "Full-time role with current listing",
         "Lower match because role is primarily C#/.NET"
+      ]
+    },
+    {
+      "id": "veeva-software-engineer-full-stack-typescript-2026-11-03",
+      "title": "Software Engineer - Full Stack with Typescript",
+      "company": "Veeva Systems",
+      "location": "Remote (United States; product hubs include Boston, Columbus, Kansas City, New York City, Pleasanton, and Raleigh)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-03",
+      "salary_min": 85000,
+      "salary_max": 225000,
+      "salary_text": "$85,000-$225,000 base; additional bonus and/or stock may apply",
+      "employment_type": "Full-time",
+      "experience_level": "Mid-Level",
+      "source": "Veeva Careers",
+      "url": "https://careers.veeva.com/job/f980d2a5-5422-45f7-a9a8-321b6a0d17d6/software-engineer-full-stack-with-typescript-boston-ma/",
+      "description_snippet": "Build a new SaaS application end to end, creating React interfaces and server-side TypeScript APIs. The role asks for 3+ years of full-stack development, JavaScript or TypeScript, React, SQL, and Node.js or similar server-side technology. US remote work is available.",
+      "key_skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "SQL",
+        "Node.js",
+        "REST APIs",
+        "Full-stack development",
+        "SaaS"
+      ],
+      "benefits_highlights": [
+        "Medical, dental, vision, and life insurance",
+        "Flexible PTO and paid holidays",
+        "Retirement programs",
+        "1% charitable giving program"
+      ],
+      "match_score": 78,
+      "match_reasons": [
+        "React, SQL, APIs, and full-stack work overlap with Liam\u2019s skills",
+        "Remote US position at a life-sciences software company",
+        "Current open listing requires 3+ years of full-stack development",
+        "TypeScript and Node.js are less direct matches than Liam\u2019s Java/Spring strengths"
       ]
     }
   ]
