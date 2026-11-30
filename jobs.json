@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-23T11:32:45Z",
-  "total": 149,
+  "last_updated": "2026-11-30T11:34:26+00:00",
+  "total": 153,
   "jobs": [
     {
       "id": "praia-health-senior-java-backend-engineer-2026-08-25",
@@ -463,48 +463,6 @@
       ]
     },
     {
-      "title": "Engineer II/III \u2013 Java / Spring Boot (AWS, APIs & Event-Driven Architecture)",
-      "company": "Mutual of Omaha",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-07-29",
-      "salary_min": 115000,
-      "salary_max": 145000,
-      "salary_text": "Engineer II $115,000-$135,000; Engineer III $135,000-$145,000 plus bonus",
-      "employment_type": "Full-time",
-      "experience_level": "Mid-Senior",
-      "source": "Mutual of Omaha Careers",
-      "url": "https://www.mutualofomaha.com/careers/jobs/detail/505066",
-      "description_snippet": "Help modernize Group Insurance through cloud-native Java and Spring Boot microservices, REST APIs, AWS, Kafka, MongoDB, and MuleSoft integrations. The role is remote and open through Aug. 28, 2026.",
-      "key_skills": [
-        "Java",
-        "Spring Boot",
-        "REST APIs",
-        "Microservices",
-        "AWS",
-        "Kafka",
-        "Docker",
-        "Kubernetes"
-      ],
-      "benefits_highlights": [
-        "Annual bonus opportunity",
-        "401(k) with company contribution and match",
-        "Paid holidays",
-        "Work-life balance"
-      ],
-      "match_score": 97,
-      "match_reasons": [
-        "Excellent Java/Spring Boot fit",
-        "REST APIs and microservices",
-        "AWS, Kafka, Docker/Kubernetes",
-        "Remote US full-time",
-        "Insurance/benefits domain"
-      ],
-      "id": "mutual-of-omaha-engineer-ii-iii-java-spring-boot-aws-apis-event-driven-architecture-2026-07-29"
-    },
-    {
       "id": "mutual-of-omaha-engineer-iii-java-spring-boot-restful-apis-2026-09-03",
       "title": "Engineer III (Java, Spring Boot, RESTful APIs)",
       "company": "Mutual of Omaha",
@@ -669,48 +627,6 @@
         "Relational database and CI/CD alignment",
         "Remote U.S.-based opportunity",
         "Engineer II seniority matches target"
-      ]
-    },
-    {
-      "id": "eliassen-group-senior-full-stack-java-developer-2026-07-29",
-      "title": "Senior Full Stack Java Developer",
-      "company": "Eliassen Group",
-      "location": "Remote (US)",
-      "location_type": "Remote",
-      "is_wny": false,
-      "is_remote": true,
-      "posted_date": "2026-07-29",
-      "salary_min": 145600,
-      "salary_max": 166400,
-      "salary_text": "$70-$80/hr W2",
-      "employment_type": "Full-time",
-      "experience_level": "Senior",
-      "source": "Eliassen Careers",
-      "url": "https://careers.eliassen.com/Gxg7yU/senior-full-stack-java-developer-development-anywhere-a1wuq000001n4uv2ai",
-      "description_snippet": "Remote healthcare full-stack Java contract role building and supporting healthcare applications. The listing calls for Java, Spring Boot, REST APIs, microservices, React or Angular, SQL, relational databases, and end-to-end development.",
-      "key_skills": [
-        "Java",
-        "Spring Boot",
-        "REST APIs",
-        "Microservices",
-        "React",
-        "SQL",
-        "Relational databases",
-        "Healthcare integrations"
-      ],
-      "benefits_highlights": [
-        "$70-$80/hr W2 rate",
-        "Medical, dental, vision, 401(k), and life insurance",
-        "Remote healthcare application work",
-        "End-to-end feature ownership"
-      ],
-      "match_score": 96,
-      "match_reasons": [
-        "Excellent Java/Spring Boot fit",
-        "Healthcare application domain",
-        "Full-stack React/Angular and SQL",
-        "Remote US full-time W2",
-        "Benefits listed"
       ]
     },
     {
@@ -2777,6 +2693,48 @@
       ]
     },
     {
+      "id": "cotiviti-software-engineer-2026-11-25",
+      "title": "Software Engineer",
+      "company": "Cotiviti",
+      "location": "Remote (United States)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-25",
+      "salary_min": 91000,
+      "salary_max": 118000,
+      "salary_text": "$91,000-$118,000/year",
+      "employment_type": "Full-time",
+      "experience_level": "Mid-level (3+ years)",
+      "source": "Cotiviti Careers (iCIMS)",
+      "url": "https://careers-cotiviti.icims.com/jobs/23986/software-engineer/job",
+      "description_snippet": "Remote U.S. software engineer for Cotiviti's healthcare analytics product suite. The employer page lists full-time employment, Java and Spring-family requirements, and an anticipated application-window close of February 23, 2027; it notes the window may close earlier if a qualified candidate is selected.",
+      "key_skills": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "Hibernate",
+        "REST APIs",
+        "SQL",
+        "Cloud",
+        "Containers"
+      ],
+      "benefits_highlights": [
+        "Remote U.S. role",
+        "Medical, dental, and vision",
+        "401(k) with company contribution",
+        "Paid time off",
+        "Life and disability insurance"
+      ],
+      "match_score": 93,
+      "match_reasons": [
+        "Strong Java and Spring ecosystem overlap",
+        "Healthcare analytics product domain",
+        "Remote full-time role open to U.S. applicants",
+        "Salary and application window are stated by the employer"
+      ]
+    },
+    {
       "id": "alltech-consulting-services-inc-java-full-stack-developer-2026-08-18",
       "title": "Java Full Stack Developer",
       "company": "Alltech Consulting Services, Inc.",
@@ -4027,6 +3985,48 @@
         "Java/Python/SQL overlap",
         "Remote anywhere in the U.S.",
         "Cloud and data-intensive backend work"
+      ]
+    },
+    {
+      "id": "ge-healthcare-senior-software-engineer-2026-11-17",
+      "title": "Senior Software Engineer",
+      "company": "GE HealthCare",
+      "location": "Remote (United States; work authorization required)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-17",
+      "salary_min": 109600,
+      "salary_max": 164400,
+      "salary_text": "$109,600-$164,400/year base, plus possible incentives",
+      "employment_type": "Full-time",
+      "experience_level": "Senior (4+ years)",
+      "source": "Jobs Every Hour (employer-page check)",
+      "url": "https://jobseveryhour.com/job/senior-software-engineer-ge-healthcare/",
+      "description_snippet": "Remote U.S. full-time software engineering role for GE HealthCare. The listing reported it still on the employer careers page when checked November 30, and asks for Java/J2EE, Spring Boot, cloud, distributed systems, containerized microservices, APIs, and testing; the employer salary range is $109,600-$164,400.",
+      "key_skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Cloud",
+        "Docker",
+        "Distributed Systems",
+        "TDD"
+      ],
+      "benefits_highlights": [
+        "Medical, dental, and vision",
+        "401(k) contributions",
+        "Paid time off",
+        "Tuition reimbursement",
+        "Life and disability insurance"
+      ],
+      "match_score": 90,
+      "match_reasons": [
+        "Strong Java and Spring Boot alignment",
+        "Cloud-native services, APIs, and distributed systems",
+        "Healthcare technology mission",
+        "Remote full-time U.S. role with salary range listed"
       ]
     },
     {
@@ -5336,6 +5336,40 @@
       ]
     },
     {
+      "id": "bright-vision-technologies-senior-java-developer-2026-11-28",
+      "title": "Senior Java Developer",
+      "company": "Bright Vision Technologies",
+      "location": "Remote (United States)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-28",
+      "salary_min": 115000,
+      "salary_max": 165000,
+      "salary_text": "$115,000-$165,000/year",
+      "employment_type": "Full-time",
+      "experience_level": "Senior",
+      "source": "Remote Rocketship (listing; employer status not independently stated)",
+      "url": "https://www.remoterocketship.com/us/jobs/java-software-engineer/",
+      "description_snippet": "Remote U.S. full-time senior Java role listed as added yesterday on the November 29 Remote Rocketship results page. The page lists Java, Spring Boot, Hibernate, JUnit, SQL, Gradle, and Maven; it does not provide a direct employer application URL.",
+      "key_skills": [
+        "Java",
+        "Spring Boot",
+        "Hibernate",
+        "JUnit",
+        "SQL",
+        "Gradle",
+        "Maven"
+      ],
+      "benefits_highlights": [],
+      "match_score": 85,
+      "match_reasons": [
+        "Java, Spring Boot, SQL, and JUnit overlap",
+        "Remote U.S. full-time role",
+        "Salary range is listed"
+      ]
+    },
+    {
       "id": "mutual-of-omaha-software-engineer-financial-data-integration-2026-08-24",
       "title": "Software Engineer, Financial Data Integration",
       "company": "Mutual of Omaha",
@@ -5571,6 +5605,42 @@
       ]
     },
     {
+      "id": "sarnova-java-developer-2026-11-12",
+      "title": "Java Developer",
+      "company": "Sarnova",
+      "location": "Remote (United States)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-12",
+      "salary_min": 52000,
+      "salary_max": 79000,
+      "salary_text": "$52,000-$79,000/year (estimated by listing site)",
+      "employment_type": "Full-time",
+      "experience_level": "Not stated",
+      "source": "Remote Rocketship (listing; employer status not independently stated)",
+      "url": "https://www.remoterocketship.com/us/jobs/java-software-engineer/",
+      "description_snippet": "Remote U.S. full-time Java role at Sarnova, a healthcare company, listed November 12 on the current Remote Rocketship results page. Skills listed include Java, Spring Boot, JUnit, React, Kafka, microservices, and REST/SOAP services; salary is an estimate, and no direct application URL is shown.",
+      "key_skills": [
+        "Java",
+        "Spring Boot",
+        "JUnit",
+        "React",
+        "Kafka",
+        "Microservices",
+        "REST APIs"
+      ],
+      "benefits_highlights": [
+        "Healthcare-sector employer"
+      ],
+      "match_score": 84,
+      "match_reasons": [
+        "Java, Spring Boot, JUnit, and React overlap",
+        "Healthcare-sector employer",
+        "Remote U.S. full-time listing"
+      ]
+    },
+    {
       "id": "gitlab-intermediate-backend-engineer-amer-2026-10-04",
       "title": "Intermediate Backend Engineer, AMER",
       "company": "GitLab",
@@ -5686,48 +5756,6 @@
         "Healthcare product and data-intensive backend work",
         "APIs and distributed systems overlap",
         "Remote full-time U.S. role"
-      ]
-    },
-    {
-      "id": "acv-auctions-software-engineer-iv-viper-engineering-2026-07-27",
-      "title": "Software Engineer IV, Viper Engineering",
-      "company": "ACV Auctions",
-      "location": "Buffalo, NY",
-      "location_type": "On-site",
-      "is_wny": true,
-      "is_remote": false,
-      "posted_date": "2026-07-27",
-      "salary_min": 130000,
-      "salary_max": 180000,
-      "salary_text": "$130,000 - $180,000 / year",
-      "employment_type": "Full-time",
-      "experience_level": "Senior",
-      "source": "ZipRecruiter",
-      "url": "https://www.ziprecruiter.com/c/acv/Job/Software-Engineer-IV,-Viper-Engineering/-in-Buffalo,NY?jid=e1588c360f6c2ae0",
-      "description_snippet": "Senior Buffalo backend role on ACV MAX Digital, maintaining C# and ASP.NET services hosted in AWS and using SQL Server. The listing emphasizes enterprise application architecture and high-quality, team-oriented development.",
-      "key_skills": [
-        "C#",
-        "ASP.NET",
-        "SQL Server",
-        "AWS",
-        "Backend development",
-        "Enterprise architecture",
-        "Testing",
-        "SaaS"
-      ],
-      "benefits_highlights": [
-        "$130,000-$180,000 salary range",
-        "Medical, dental, and vision",
-        "Life insurance",
-        "Retirement and PTO"
-      ],
-      "match_score": 82,
-      "match_reasons": [
-        "Senior backend engineering scope",
-        "AWS and SQL Server",
-        "Enterprise application architecture",
-        "Full-time Buffalo/WNY role",
-        "Strong software quality focus"
       ]
     },
     {
@@ -5850,6 +5878,74 @@
       ]
     },
     {
+      "id": "bright-vision-technologies-application-developer-java-2026-11-27",
+      "title": "Application Developer - Java",
+      "company": "Bright Vision Technologies",
+      "location": "Remote (United States)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-27",
+      "salary_min": 115000,
+      "salary_max": 165000,
+      "salary_text": "$115,000-$165,000/year",
+      "employment_type": "Full-time",
+      "experience_level": "Not stated",
+      "source": "Remote Rocketship (listing; employer status not independently stated)",
+      "url": "https://www.remoterocketship.com/us/jobs/java-software-engineer/",
+      "description_snippet": "Remote U.S. full-time Java application developer listed two days ago on the November 29 Remote Rocketship results page. The page lists Java, Spring Boot, Hibernate, JUnit, SQL, Gradle, and Maven; it does not provide a direct employer application URL.",
+      "key_skills": [
+        "Java",
+        "Spring Boot",
+        "Hibernate",
+        "JUnit",
+        "SQL",
+        "Gradle",
+        "Maven"
+      ],
+      "benefits_highlights": [],
+      "match_score": 82,
+      "match_reasons": [
+        "Java, Spring Boot, SQL, and JUnit overlap",
+        "Remote U.S. full-time role",
+        "Salary range is listed"
+      ]
+    },
+    {
+      "id": "unissant-java-engineer-2026-11-23",
+      "title": "Java Engineer",
+      "company": "Unissant",
+      "location": "Remote (United States)",
+      "location_type": "Remote",
+      "is_wny": false,
+      "is_remote": true,
+      "posted_date": "2026-11-23",
+      "salary_min": 99000,
+      "salary_max": 164000,
+      "salary_text": "$99,000-$164,000/year",
+      "employment_type": "Full-time",
+      "experience_level": "Not stated",
+      "source": "Remote Rocketship (listing; employer status not independently stated)",
+      "url": "https://www.remoterocketship.com/us/jobs/java-software-engineer/",
+      "description_snippet": "Remote U.S. full-time Java engineering role listed six days ago on the November 29 Remote Rocketship results page. The page lists Java, Spring Boot, Hibernate, AWS, Docker, Python, Redis, and cloud technologies; it does not provide a direct employer application URL.",
+      "key_skills": [
+        "Java",
+        "Spring Boot",
+        "Python",
+        "Docker",
+        "AWS",
+        "Hibernate",
+        "Redis"
+      ],
+      "benefits_highlights": [],
+      "match_score": 82,
+      "match_reasons": [
+        "Java and Spring Boot match",
+        "Python and Docker overlap",
+        "Remote U.S. full-time role with salary range listed"
+      ]
+    },
+    {
       "id": "gitlab-senior-backend-engineer-2026-08-15",
       "title": "Senior Backend Engineer",
       "company": "GitLab",
@@ -5889,6 +5985,44 @@
         "APIs, SQL, and container operations",
         "High-scale reliability work",
         "Strong DevOps alignment"
+      ]
+    },
+    {
+      "id": "valene-health-full-stack-engineer-2026-11-20",
+      "title": "Software Engineer I, Full-Stack",
+      "company": "Valene Health",
+      "location": "Buffalo, NY",
+      "location_type": "On-site",
+      "is_wny": true,
+      "is_remote": false,
+      "posted_date": "2026-11-20",
+      "salary_min": 70000,
+      "salary_max": 125000,
+      "salary_text": "$70,000-$125,000/year",
+      "employment_type": "Full-time",
+      "experience_level": "Entry-level (Software Engineer I)",
+      "source": "Jobs Every Hour / 43North listing",
+      "url": "https://jobseveryhour.com/job/valene-health-full-stack-engineer-43north/",
+      "description_snippet": "Buffalo on-site full-stack role building a healthcare AI automation platform. The listing was reported on the employer's careers page at 11:12 UTC on November 30; it accepts substantial personal projects or coursework and emphasizes Node.js, TypeScript, React or Next.js, SQL, PostgreSQL, APIs, and Git.",
+      "key_skills": [
+        "React",
+        "SQL",
+        "REST APIs",
+        "PostgreSQL",
+        "Git",
+        "Automated Testing",
+        "Full-Stack Development"
+      ],
+      "benefits_highlights": [
+        "Potential equity compensation",
+        "Buffalo healthcare AI startup role"
+      ],
+      "match_score": 79,
+      "match_reasons": [
+        "Buffalo/WNY location bonus",
+        "Healthcare AI product",
+        "React, SQL, and API work overlap with Liam's strengths",
+        "Entry-level role accepts substantial project experience"
       ]
     },
     {
